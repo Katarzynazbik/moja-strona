@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moja pierwsza strona</title>
+  <!-- Tutaj podłączamy plik z wyglądem strony (kolory, czcionki, odstępy) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Górny pasek z nazwą strony i menu -->
+  <header class="naglowek">
+    <div class="kontener naglowek-wnetrze">
+      <a href="#" class="logo">Moja strona</a>
+      <nav class="menu">
+        <a href="#o-stronie">O stronie</a>
+        <a href="#nauka">Czego się uczę</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Duże powitanie na górze strony -->
+  <section class="powitanie">
+    <div class="kontener">
+      <p class="etykieta">Strona testowa</p>
+      <h1>Cześć! To moja pierwsza strona internetowa.</h1>
+      <p class="wstep">
+        Uczę się, jak powstają strony. Ta strona jest moim placem zabaw —
+        mogę tu wszystko zmieniać i sprawdzać, co się stanie.
+      </p>
+      <a href="#o-stronie" class="przycisk">Zobacz więcej</a>
+    </div>
+  </section>
+
+  <!-- Sekcja: O stronie -->
+  <section id="o-stronie" class="sekcja">
+    <div class="kontener">
+      <h2>O stronie</h2>
+      <p>
+        Strona składa się z dwóch plików. Plik <strong>index.html</strong>
+        zawiera treść, czyli teksty i nagłówki. Plik <strong>style.css</strong>
+        decyduje o wyglądzie: kolorach, czcionkach i odstępach.
+      </p>
+    </div>
+  </section>
+
+  <!-- Sekcja: Czego się uczę (trzy kafelki) -->
+  <section id="nauka" class="sekcja sekcja-jasna">
+    <div class="kontener">
+      <h2>Czego się uczę</h2>
+      <div class="kafelki">
+        <div class="kafelek">
+          <div class="ikona">📄</div>
+          <h3>HTML</h3>
+          <p>Jak zbudować treść strony: nagłówki, akapity, linki i obrazki.</p>
+        </div>
+        <div class="kafelek">
+          <div class="ikona">🎨</div>
+          <h3>CSS</h3>
+          <p>Jak nadać stronie wygląd: kolory, czcionki i układ elementów.</p>
+        </div>
+        <div class="kafelek">
+          <div class="ikona">💾</div>
+          <h3>Git i GitHub</h3>
+          <p>Jak zapisywać kolejne wersje pracy i przechowywać je w internecie.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sekcja: Kontakt -->
+  <section id="kontakt" class="sekcja">
+    <div class="kontener">
+      <h2>Kontakt</h2>
+      <p>Tu w przyszłości pojawi się sposób, jak się ze mną skontaktować.</p>
+    </div>
+  </section>
+
+  <!-- Stopka na samym dole -->
+  <footer class="stopka">
+    <div class="kontener">
+      <p>Zrobione z ciekawości · 2026</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,187 @@
+/* ===== Kolory strony — zmień je tutaj, a zmienią się wszędzie ===== */
+:root {
+  --tlo: #ffffff;           /* główne tło */
+  --tlo-jasne: #f4f7f6;     /* tło co drugiej sekcji */
+  --tekst: #2f3a3a;         /* kolor tekstu */
+  --tekst-szary: #6b7878;   /* kolor mniej ważnego tekstu */
+  --akcent: #7fb7a4;        /* kolor przycisku i wyróżnień (szałwiowa zieleń) */
+  --akcent-ciemny: #5e9986; /* kolor przycisku po najechaniu myszką */
+  --ramka: #e3ebe8;         /* kolor delikatnych linii */
+}
+
+/* ===== Ustawienia ogólne ===== */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth; /* płynne przewijanie po kliknięciu w menu */
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--tekst);
+  background: var(--tlo);
+}
+
+h1, h2, h3 {
+  line-height: 1.25;
+  margin-top: 0;
+}
+
+/* Kontener trzyma treść na środku i nie pozwala jej być za szeroką */
+.kontener {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ===== Górny pasek ===== */
+.naglowek {
+  position: sticky;
+  top: 0;
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid var(--ramka);
+  backdrop-filter: blur(6px);
+  z-index: 10;
+}
+
+.naglowek-wnetrze {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+}
+
+.logo {
+  font-weight: 700;
+  color: var(--tekst);
+  text-decoration: none;
+}
+
+.menu a {
+  margin-left: 24px;
+  color: var(--tekst-szary);
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.menu a:hover {
+  color: var(--akcent-ciemny);
+}
+
+/* ===== Powitanie ===== */
+.powitanie {
+  padding: 110px 0 100px;
+  background: linear-gradient(180deg, #eef6f3 0%, var(--tlo) 100%);
+}
+
+.etykieta {
+  display: inline-block;
+  margin: 0 0 16px;
+  padding: 4px 14px;
+  font-size: 14px;
+  color: var(--akcent-ciemny);
+  background: #e2f0eb;
+  border-radius: 999px;
+}
+
+.powitanie h1 {
+  font-size: 44px;
+  max-width: 720px;
+  margin-bottom: 20px;
+}
+
+.wstep {
+  font-size: 20px;
+  color: var(--tekst-szary);
+  max-width: 620px;
+  margin: 0 0 32px;
+}
+
+.przycisk {
+  display: inline-block;
+  padding: 12px 28px;
+  color: #ffffff;
+  background: var(--akcent);
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.przycisk:hover {
+  background: var(--akcent-ciemny);
+}
+
+/* ===== Sekcje ===== */
+.sekcja {
+  padding: 80px 0;
+}
+
+.sekcja-jasna {
+  background: var(--tlo-jasne);
+}
+
+.sekcja h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.sekcja p {
+  max-width: 680px;
+}
+
+/* ===== Kafelki ===== */
+.kafelki {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.kafelek {
+  padding: 28px;
+  background: var(--tlo);
+  border: 1px solid var(--ramka);
+  border-radius: 16px;
+}
+
+.kafelek .ikona {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.kafelek h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.kafelek p {
+  margin: 0;
+  font-size: 16px;
+  color: var(--tekst-szary);
+}
+
+/* ===== Stopka ===== */
+.stopka {
+  padding: 32px 0;
+  border-top: 1px solid var(--ramka);
+  text-align: center;
+  font-size: 14px;
+  color: var(--tekst-szary);
+}
+
+/* ===== Na małych ekranach (telefon) ===== */
+@media (max-width: 600px) {
+  .powitanie h1 {
+    font-size: 32px;
+  }
+  .menu a {
+    margin-left: 14px;
+    font-size: 14px;
+  }
+}
